@@ -1,0 +1,41 @@
+Eşikler: {"ma": 0.1459, "he": 0.111, "ex": 0.1551, "se": 0.2183}
+
+1) Kutu durumları
+durum  doğru  kaçırılan  yanlış alarm  yakalama %  kesinlik %
+sinif                                                        
+ma       563       1478          1057        28.0        35.0
+he      1245       5212          1199        19.0        51.0
+ex      2844       5476          2078        34.0        58.0
+se        67        147           146        31.0        31.0
+
+2) Yanlış alarm türleri (%)
+fp_turu  arka plan (etiketsiz lezyon olabilir)  konum hatası  sınıf karışıklığı
+sinif                                                                          
+ma                                        21.0          14.0               65.0
+he                                        32.0          58.0               10.0
+ex                                        55.0          44.0                1.0
+se                                        77.0           7.0               16.0
+
+3) Boyuta göre yakalama %
+aralik    <8  8–16  16–32  32–64   >64
+sinif                                 
+ma      12.0  47.0   19.0    0.0   NaN
+he       0.0   5.0   35.0   45.0  37.0
+ex       5.0  52.0   66.0   72.0  49.0
+se       0.0   0.0   10.0   57.0  59.0
+
+Lezyon sayısı
+aralik    <8  8–16  16–32  32–64  >64
+sinif                                
+ma       952   877    197     15    0
+he      1640  1775   1855    859  328
+ex      3800  2326   1438    583  173
+se        42    23     39     76   34
+
+6) Kutu sayıları
+bolum  train   val  test
+sinif                   
+ma     11566  2556  2041
+he      9478  1342  6457
+ex     35696  1920  8320
+se      1460   349   214

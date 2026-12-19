@@ -1,0 +1,41 @@
+{
+ "aciklama": "DDR XML kutuları ile piksel maskelerinden (8-bağlantılı bileşen) üretilen kutuların karşılaştırması; eşleşen çiftlerde ortalama kayma (piksel).",
+ "kayma_dx_dy": {
+  "egitim": [
+   1.0,
+   1.0
+  ],
+  "dogrulama": [
+   1.0,
+   1.0
+  ],
+  "test": [
+   1.0,
+   1.0
+  ]
+ },
+ "boyut_farki": 0.0,
+ "egitim_xml_kopyalari": {
+  "ma": "11566 = 2 x 5783",
+  "he": "9478 = 2 x 4739",
+  "se": "1460 = 2 x 730",
+  "ex": "35696 kutunun %62si kopya (bazıları 3 kez)"
+ },
+ "dogrulama_test_kopya": 0,
+ "ayna_TTA_dogrulama_x_duzeltmesi": {
+  "0": 0.392,
+  "1": 0.396,
+  "2": 0.398,
+  "3": 0.416,
+  "4": 0.44,
+  "5": 0.445,
+  "6": 0.439,
+  "7": 0.419,
+  "8": 0.395
+ },
+ "gevsek_olcut_test_SON": {
+  "IoU>=0.5": 0.224,
+  "IoU>=0.3": 0.282,
+  "IoU>=0.1": 0.317
+ }
+}
